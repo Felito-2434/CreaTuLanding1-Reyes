@@ -1,0 +1,1 @@
+por ahora tengo esto hecho, tenfria que ordenar la foto de inicio, y mover todo, aparte de que cuando hagas click cree una interaccion para el usuario.
